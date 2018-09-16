@@ -4,3 +4,5 @@
 3. Select the desired week.
 4. Select *Set league-ranked matches* from the *Action* menu, and click the *Go* button.
 5. Review the messages for the matches created, spot-check a few to make sure they are correct.
+
+[Video](https://vimeo.com/289006566)
