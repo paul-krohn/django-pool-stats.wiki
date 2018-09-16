@@ -6,3 +6,5 @@
 6. A lot of communication with affected captains and venues is needed, but once that is sorted out, edit each match (click on the numbered link in the *ID* column), select an available table from the
 *Alternate table* menu, and save the match.
 7. Repeat until no double-booked tables are found.
+
+[Video](https://vimeo.com/289006511)
