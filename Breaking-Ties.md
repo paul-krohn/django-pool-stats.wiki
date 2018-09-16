@@ -7,3 +7,5 @@
 7. Navigate to the [Season admin](https://www.sfpapool.org/admin/stats/season/) view.
 8. Select the current season, then the *Update stats* from the *Action* menu, and click the *Go* button.
 9. Navigate back to the [Teams admin view](https://www.sfpapool.org/admin/stats/team/). Re-run the *Detect ties* action on all the teams, verify there are no ties remaining.
+
+[Video](https://vimeo.com/289006435)
