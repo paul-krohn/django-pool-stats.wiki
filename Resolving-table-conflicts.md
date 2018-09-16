@@ -1,4 +1,3 @@
-## Resolving table conflicts ##
 1. Navigate to the [Matches admin view](https://www.sfpapool.org/admin/stats/match/).
 2. Filter matches on the relevant season and week.
 3. Select all the matches, using the checkbox in the header row of the list of teams.
